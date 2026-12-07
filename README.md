@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Parveen Parmar.
 
-Senior backend engineer with 12+ years of experience designing, building, and scaling Java-based enterprise systems.
+Technical Architect with 12+ years of experience designing, building, and scaling Java-based enterprise systems.
 
 Currently working as a Technical Lead/Architect on large-scale Order Management Systems, delivering Spring Boot microservices and event-driven solutions using Kafka and AWS. I am deeply hands-on with coding and enjoy owning features end-to-end — from system design and implementation to production stability.
 
